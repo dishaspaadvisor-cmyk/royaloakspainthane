@@ -21,8 +21,8 @@ export function Header() {
           Royal Oak Spa
         </Link>
 
-        {/* Zone 2: 5 concise single-line links */}
-        <nav aria-label="Main navigation" className="hidden md:flex items-center gap-7">
+        {/* Zone 2: concise single-line links */}
+        <nav aria-label="Main navigation" className="hidden md:flex items-center gap-6">
           {SITE_CONFIG.navLinks.map((item) => {
             const active = pathname === item.href || pathname.startsWith(`${item.href}/`);
             return (
@@ -86,7 +86,6 @@ export function Header() {
                       ...SITE_CONFIG.navLinks,
                       { label: 'Branches', href: '/branches' },
                       { label: 'Offers', href: '/offers' },
-                      { label: 'Contact', href: '/contact' },
                     ].map((link) => (
                       <Link
                         key={link.href}

@@ -18,6 +18,7 @@ export const SITE_CONFIG = {
     { label: 'Gallery', href: '/gallery' },
     { label: 'Journal', href: '/blog' },
     { label: 'About', href: '/about' },
+    { label: 'Contact', href: '/contact' },
   ],
   footerExploreLinks: [
     { label: 'All Services', href: '/services' },
@@ -30,7 +31,7 @@ export const SITE_CONFIG = {
   footerCompanyLinks: [
     { label: 'About Royal Oak Spa', href: '/about' },
     { label: 'Book Appointment', href: '/booking' },
-    { label: 'Contact & Directions', href: '/contact' },
+    { label: 'Contact Us', href: '/contact' },
     { label: 'HTML Sitemap', href: '/sitemap' },
     { label: 'SEO & Migration Report', href: '/seo-strategy' },
   ],

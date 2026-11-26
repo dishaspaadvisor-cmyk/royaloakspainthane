@@ -1,6 +1,7 @@
-import { MessageCircle, Phone } from 'lucide-react';
+import { ArrowRight, MessageCircle, Phone } from 'lucide-react';
+import { Link } from 'react-router-dom';
 
-export function OfferActions({ offer }) {
+export function OfferActions({ offer, onClose }) {
   return (
     <div className="mt-5 space-y-3">
       <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2">
@@ -23,9 +24,17 @@ export function OfferActions({ offer }) {
         </a>
       </div>
 
-      <p className="text-[11px] leading-relaxed text-[#17120E]/55 dark:text-[#F7F3EC]/55">
-        {offer.disclaimer}
-      </p>
+      <div className="flex flex-wrap items-center justify-between gap-2 text-[11px] leading-relaxed text-[#17120E]/55 dark:text-[#F7F3EC]/55">
+        <p>{offer.disclaimer}</p>
+        <Link
+          to="/contact"
+          onClick={onClose}
+          className="inline-flex shrink-0 items-center gap-1 font-semibold text-[#B58B46] hover:underline"
+        >
+          <span>Contact Us</span>
+          <ArrowRight className="h-3 w-3" aria-hidden="true" />
+        </Link>
+      </div>
     </div>
   );
 }

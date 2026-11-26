@@ -137,6 +137,12 @@ export function LocationDetailPage() {
                   >
                     Directions
                   </a>
+                  <Link
+                    to="/contact"
+                    className="border border-[#F7F3EC]/25 px-4 py-2.5 text-sm font-medium text-[#F7F3EC] hover:border-[#B58B46]"
+                  >
+                    Contact Us
+                  </Link>
                 </div>
               </div>
 

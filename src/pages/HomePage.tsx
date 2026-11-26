@@ -518,6 +518,15 @@ export function HomePage() {
                 <p className="text-[#17120E]/80 dark:text-[#F7F3EC]/80">
                   Email: {BUSINESS_INFO.contact.email}
                 </p>
+                <div className="pt-2">
+                  <Link
+                    to="/contact"
+                    className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#B58B46] hover:underline"
+                  >
+                    <span>Contact Us &amp; Get Directions</span>
+                    <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+                  </Link>
+                </div>
               </div>
             </div>
 

@@ -66,6 +66,8 @@ async function startServer() {
     const {
       customerName = '',
       phone = '',
+      email = '',
+      guestCount = '',
       serviceName = '',
       serviceSlug = '',
       branchName = '',
@@ -77,12 +79,17 @@ async function startServer() {
 
     const trimmedName = String(customerName).trim();
     const cleanedPhone = String(phone).replace(/[^\d+]/g, '');
+    const trimmedEmail = String(email).trim().slice(0, 120);
+    const trimmedGuests = String(guestCount).trim().slice(0, 40);
 
     if (trimmedName.length < 2) {
       return res.status(400).json({ error: 'Please provide your full name (at least 2 characters).' });
     }
     if (cleanedPhone.length < 10) {
       return res.status(400).json({ error: 'Please provide a valid 10-digit Indian phone or WhatsApp number.' });
+    }
+    if (trimmedEmail && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(trimmedEmail)) {
+      return res.status(400).json({ error: 'Please provide a valid email address.' });
     }
     if (!serviceSlug || !preferredDate || !preferredTime) {
       return res.status(400).json({ error: 'Please choose a treatment, preferred date, and time window.' });
@@ -103,6 +110,11 @@ async function startServer() {
       Name: trimmedName,
       phone: cleanedPhone,
       Phone: cleanedPhone,
+      email: trimmedEmail,
+      Email: trimmedEmail,
+      guestCount: trimmedGuests,
+      guests: trimmedGuests,
+      Guests: trimmedGuests,
       service: resolvedService,
       Service: resolvedService,
       serviceName: resolvedService,

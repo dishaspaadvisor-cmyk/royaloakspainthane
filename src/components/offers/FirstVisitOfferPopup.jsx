@@ -149,7 +149,7 @@ export function FirstVisitOfferPopup() {
 
             <div className="flex flex-1 flex-col justify-between px-6 py-6 sm:px-8 sm:py-7 md:w-[52%] md:px-9 md:py-8">
               <OfferDetails offer={FIRST_VISIT_OFFER} titleId={titleId} />
-              <OfferActions offer={FIRST_VISIT_OFFER} />
+              <OfferActions offer={FIRST_VISIT_OFFER} onClose={handleClose} />
             </div>
           </motion.div>
         </motion.div>

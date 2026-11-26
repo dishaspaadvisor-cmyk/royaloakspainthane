@@ -321,13 +321,21 @@ export function ServiceDetailPage() {
                 <p className="mt-2 text-xs tabular-nums text-[#17120E]/75 dark:text-[#F7F3EC]/75">
                   Open daily: {branch.openingHours}
                 </p>
-                <Link
-                  to={`/branches/${branch.slug}`}
-                  className="mt-4 inline-flex items-center gap-1.5 text-xs font-semibold text-[#B58B46] hover:underline"
-                >
-                  <span>View Branch Directions</span>
-                  <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
-                </Link>
+                <div className="mt-4 flex flex-wrap items-center gap-4">
+                  <Link
+                    to={`/branches/${branch.slug}`}
+                    className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#B58B46] hover:underline"
+                  >
+                    <span>View Branch Directions</span>
+                    <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+                  </Link>
+                  <Link
+                    to="/contact"
+                    className="text-xs font-medium text-[#17120E]/80 hover:text-[#B58B46] dark:text-[#F7F3EC]/80"
+                  >
+                    Contact Us →
+                  </Link>
+                </div>
               </div>
 
               <div className="border border-[#17120E]/12 bg-[#FAF8F4] p-6 dark:border-[#F7F3EC]/12 dark:bg-[#1E1813]">
