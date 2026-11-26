@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Royal Oak Spa Thane – Luxury Massage & Wellness Sanctuary</title>
+    <meta
+      name="description"
+      content="Luxury wellness, massage therapy, and private spa treatments in Thane West. Explore traditional Thai, Balinese, Deep Tissue, Aromatherapy, and Jacuzzi rituals."
+    />
+    <meta property="og:title" content="Royal Oak Spa Thane – Luxury Massage & Wellness Sanctuary" />
+    <meta
+      property="og:description"
+      content="Luxury wellness, massage therapy, and private spa treatments in Thane West. Explore traditional Thai, Balinese, Deep Tissue, Aromatherapy, and Jacuzzi rituals."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Royal Oak Spa Thane" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Royal Oak Spa Thane – Luxury Massage & Wellness Sanctuary" />
+    <meta
+      name="twitter:description"
+      content="Luxury wellness, massage therapy, and private spa treatments in Thane West. Explore traditional Thai, Balinese, Deep Tissue, Aromatherapy, and Jacuzzi rituals."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('royal-oak-theme') || 'system';
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var resolved = stored === 'system' ? (prefersDark ? 'dark' : 'light') : stored;
+          if (resolved === 'dark') {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#F7F3EC] text-[#17120E] dark:bg-[#17120E] dark:text-[#F7F3EC] antialiased selection:bg-[#B58B46]/25 selection:text-[#17120E] dark:selection:text-[#F7F3EC]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+

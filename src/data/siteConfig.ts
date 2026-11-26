@@ -1,0 +1,42 @@
+export const SITE_CONFIG = {
+  brandName: 'Royal Oak Spa Thane',
+  shortName: 'Royal Oak Spa',
+  primaryDomain: 'https://royaloakspathane.com',
+  legacyDomains: ['https://royaloakspathane.in', 'https://royaloakspathane.co.in'],
+  defaultLocale: 'en_IN',
+  themeStorageKey: 'royal-oak-theme',
+  images: {
+    hero: '/src/assets/images/hero_royal_oak_spa_1795697893267.jpg',
+    thaiBalinese: '/src/assets/images/service_thai_balinese_1795697894273.jpg',
+    aromatherapyStones: '/src/assets/images/service_aromatherapy_stones_1795697894291.jpg',
+    jacuzziSuite: '/src/assets/images/service_jacuzzi_suite_1795697894922.jpg',
+    receptionLounge: '/src/assets/images/gallery_reception_lounge_1795697896117.jpg',
+  },
+  navLinks: [
+    { label: 'Services', href: '/services' },
+    { label: 'Locations', href: '/locations' },
+    { label: 'Gallery', href: '/gallery' },
+    { label: 'Journal', href: '/blog' },
+    { label: 'About', href: '/about' },
+  ],
+  footerExploreLinks: [
+    { label: 'All Services', href: '/services' },
+    { label: 'Thane Locations', href: '/locations' },
+    { label: 'Branch Directory', href: '/branches' },
+    { label: 'Seasonal Offers', href: '/offers' },
+    { label: 'Spa Gallery', href: '/gallery' },
+    { label: 'Wellness Journal', href: '/blog' },
+  ],
+  footerCompanyLinks: [
+    { label: 'About Royal Oak Spa', href: '/about' },
+    { label: 'Book Appointment', href: '/booking' },
+    { label: 'Contact & Directions', href: '/contact' },
+    { label: 'HTML Sitemap', href: '/sitemap' },
+    { label: 'SEO & Migration Report', href: '/seo-strategy' },
+  ],
+  footerLegalLinks: [
+    { label: 'Privacy Policy', href: '/privacy-policy' },
+    { label: 'Terms & Conditions', href: '/terms-and-conditions' },
+    { label: 'Cancellation Policy', href: '/cancellation-policy' },
+  ],
+} as const;

@@ -1,0 +1,6 @@
+{
+  "name": "Royal Oak Spa Thane",
+  "description": "Luxury wellness, massage therapy, and private spa treatments in Thane West. Explore traditional Thai, Balinese, Deep Tissue, Aromatherapy, and Jacuzzi rituals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
