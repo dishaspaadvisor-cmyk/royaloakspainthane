@@ -1,0 +1,25 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "vite",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "redirects": [
+    { "source": "/about-us", "destination": "/about", "permanent": true },
+    { "source": "/treatments", "destination": "/services", "permanent": true },
+    { "source": "/swedish-massage", "destination": "/services/swedish-massage-thane", "permanent": true },
+    { "source": "/deep-tissue", "destination": "/services/deep-tissue-massage-thane", "permanent": true },
+    { "source": "/deep-tissue-massage", "destination": "/services/deep-tissue-massage-thane", "permanent": true },
+    { "source": "/thai-massage", "destination": "/services/traditional-thai-massage-thane", "permanent": true },
+    { "source": "/balinese-massage", "destination": "/services/balinese-massage-thane", "permanent": true },
+    { "source": "/aromatherapy", "destination": "/services/french-aromatherapy-massage-thane", "permanent": true },
+    { "source": "/four-hand-massage", "destination": "/services/luxury-four-hand-massage-thane", "permanent": true },
+    { "source": "/book-now", "destination": "/booking", "permanent": true },
+    { "source": "/contact-us", "destination": "/contact", "permanent": true }
+  ],
+  "rewrites": [
+    {
+      "source": "/((?!api/|src/assets/|assets/|robots\\.txt|sitemap\\.xml|favicon\\.ico).*)",
+      "destination": "/index.html"
+    }
+  ]
+}

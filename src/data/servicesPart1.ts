@@ -14,8 +14,8 @@ export const SERVICES_PART_1: SpaService[] = [
     availability: 'pending-owner-confirmation',
     availabilityLabel: 'Enquire at Reception to Confirm Slot',
     durationNote: 'Focused upper-body format (confirm exact duration with front desk upon booking)',
-    image: SITE_CONFIG.images.hero,
-    imageAlt: 'Quiet dark oak spa treatment table prepared for Serenity Back Relaxation massage in Thane West',
+    image: SITE_CONFIG.images.therapistShoulder,
+    imageAlt: 'Spa therapist performing Serenity Back Relaxation upper-shoulder massage at Royal Oak Spa Thane West',
     shortDescription:
       'Targeted upper-back, shoulder, and lower-lumbar bodywork designed to unwind everyday desk posture fatigue without a full-body session.',
     whatIsIt:
@@ -991,8 +991,8 @@ export const SERVICES_PART_1: SpaService[] = [
     availability: 'pending-owner-confirmation',
     availabilityLabel: 'Enquire at Reception to Confirm Slot',
     durationNote: 'Oil-free attire session; confirm slot duration at reception',
-    image: SITE_CONFIG.images.thaiBalinese,
-    imageAlt: 'Crisp cotton linens and floor-to-table dry relaxation setup at Royal Oak Spa Thane',
+    image: SITE_CONFIG.images.therapistThai,
+    imageAlt: 'Female therapist performing oil-free Full Body Dry Relaxation compression and stretches over cotton attire at Royal Oak Spa Thane',
     shortDescription:
       'Oil-free, full-body compression and stretching performed over comfortable loose cotton attire—ideal for quick post-office visits without needing a shower.',
     whatIsIt:

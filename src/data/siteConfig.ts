@@ -11,6 +11,10 @@ export const SITE_CONFIG = {
     aromatherapyStones: '/src/assets/images/service_aromatherapy_stones_1795697894291.jpg',
     jacuzziSuite: '/src/assets/images/service_jacuzzi_suite_1795697894922.jpg',
     receptionLounge: '/src/assets/images/gallery_reception_lounge_1795697896117.jpg',
+    therapistShoulder: '/src/assets/images/offer_spa_therapist_1795700902966.jpg',
+    therapistReception: '/src/assets/images/spa_therapist_reception_team_1795788930183.jpg',
+    therapistFacial: '/src/assets/images/spa_female_wellness_facial_1795788931220.jpg',
+    therapistThai: '/src/assets/images/spa_therapist_thai_stretching_1795788931739.jpg',
   },
   navLinks: [
     { label: 'Services', href: '/services' },

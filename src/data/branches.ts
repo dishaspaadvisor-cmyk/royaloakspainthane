@@ -63,9 +63,9 @@ export const BRANCHES: BranchItem[] = [
       'Ground-accessible commercial complex entrance near R Mall service lane. Advance phone or WhatsApp appointment is recommended for evening slots and weekend couple suites.',
     gallery: [
       SITE_CONFIG.images.hero,
-      SITE_CONFIG.images.receptionLounge,
+      SITE_CONFIG.images.therapistReception,
+      SITE_CONFIG.images.therapistThai,
       SITE_CONFIG.images.jacuzziSuite,
-      SITE_CONFIG.images.thaiBalinese,
     ],
     availableServiceCategories: [
       'Signature & Four-Hand Rituals',

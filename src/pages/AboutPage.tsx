@@ -44,8 +44,8 @@ export function AboutPage() {
             </div>
             <div className="lg:col-span-6">
               <SpaImage
-                src={SITE_CONFIG.images.receptionLounge}
-                alt="Royal Oak Spa Thane reception desk and quiet relaxation lounge"
+                src={SITE_CONFIG.images.therapistReception}
+                alt="Royal Oak Spa Thane hospitality specialists welcoming guests at the dark oak reception lounge"
                 aspectClass="aspect-[16/9]"
                 priority
               />

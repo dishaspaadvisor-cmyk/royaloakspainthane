@@ -358,8 +358,8 @@ export const SERVICES_PART_2: SpaService[] = [
     availability: 'confirmed',
     availabilityLabel: 'Available Daily · Core Menu',
     durationNote: 'Oil-free stretching format; confirm session duration at reception',
-    image: SITE_CONFIG.images.thaiBalinese,
-    imageAlt: 'Traditional Thai massage room with warm woven accents and cotton linens at Royal Oak Spa Thane',
+    image: SITE_CONFIG.images.therapistThai,
+    imageAlt: 'Female spa therapist guiding oil-free Traditional Thai stretching in a serene oak treatment suite at Royal Oak Spa Thane',
     shortDescription:
       'Energizing, oil-free ancient Thai bodywork combining rhythmic palm acupressure with guided passive yoga-like stretches.',
     whatIsIt:
@@ -686,8 +686,8 @@ export const SERVICES_PART_2: SpaService[] = [
     availability: 'pending-owner-confirmation',
     availabilityLabel: 'Enquire at Reception to Confirm Slot',
     durationNote: 'Focused upper-head, neck & shoulder slot; confirm at reception',
-    image: SITE_CONFIG.images.hero,
-    imageAlt: 'Calm quiet suite prepared for Head & Scalp Relaxation Massage at Royal Oak Spa Thane',
+    image: SITE_CONFIG.images.therapistFacial,
+    imageAlt: 'Calm guest receiving a soothing Head & Scalp Relaxation massage from a female spa therapist at Royal Oak Spa Thane',
     shortDescription:
       'Soothing fingertip pressure across the scalp, temples, jaw, and upper neck to melt away screen fatigue and mental tension.',
     whatIsIt:
@@ -768,8 +768,8 @@ export const SERVICES_PART_2: SpaService[] = [
     availability: 'pending-owner-confirmation',
     availabilityLabel: 'Enquire at Reception to Confirm Slot',
     durationNote: 'Bespoke female-guest ritual; confirm duration & therapist at booking',
-    image: SITE_CONFIG.images.receptionLounge,
-    imageAlt: 'Calm private lounge and treatment space for Heritage Womens Signature Therapy in Thane',
+    image: SITE_CONFIG.images.therapistFacial,
+    imageAlt: 'Woman guest resting in warm candlelit serenity during Heritage Womens Signature Therapy at Royal Oak Spa Thane',
     shortDescription:
       'A gentle, deeply restorative full-body spa ritual curated around skin nourishment, postural relief, and serene unhurried calm for female guests.',
     whatIsIt:
@@ -930,8 +930,8 @@ export const SERVICES_PART_2: SpaService[] = [
     availability: 'confirmed',
     availabilityLabel: 'Available Daily · Core Menu',
     durationNote: 'Standard & extended formats available upon reception confirmation',
-    image: SITE_CONFIG.images.hero,
-    imageAlt: 'Classic Swedish Relaxation Massage linen suite at Royal Oak Spa Thane',
+    image: SITE_CONFIG.images.therapistShoulder,
+    imageAlt: 'Spa therapist performing Classic Swedish Relaxation upper-back massage over fresh ivory cotton linens at Royal Oak Spa Thane',
     shortDescription:
       'Timeless European five-stroke full-body relaxation featuring smooth gliding, gentle kneading, and rhythmic calming pacing.',
     whatIsIt:

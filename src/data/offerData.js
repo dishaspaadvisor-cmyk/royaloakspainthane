@@ -1,4 +1,5 @@
 import { BUSINESS_INFO } from './businessInfo';
+import { SITE_CONFIG } from './siteConfig';
 
 const WHATSAPP_PREFILL_MESSAGE =
   'Hello Royal Oak Spa Thane, I would like to know more about your first visit offer and available massage services.';
@@ -29,7 +30,7 @@ export const FIRST_VISIT_OFFER = {
   whatsappLabel: 'WhatsApp',
   disclaimer:
     'Offer availability may vary. Please confirm details with the spa before visiting.',
-  image: '/src/assets/images/offer_spa_therapist_1795700902966.jpg',
+  image: SITE_CONFIG.images.therapistShoulder,
   imageAlt:
     'Professional therapist at Royal Oak Spa Thane performing a calming shoulder massage in a private oak suite',
   phoneDisplay: BUSINESS_INFO.contact.primaryPhone,
